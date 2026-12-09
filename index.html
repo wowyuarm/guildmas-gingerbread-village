@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gingerbread Village — built in parallel</title>
+<link rel="stylesheet" href="village.css">
+</head>
+<body>
+
+<div class="stage">
+  <div class="sky"></div>
+  <div class="stars"></div>
+  <div class="horizon-glow"></div>
+  <div class="moon"></div>
+  <div class="ridge ridge--far"></div>
+  <div class="ridge ridge--near"></div>
+
+  <div class="ground"></div>
+  <div class="ground-line"></div>
+
+  <!-- plots mount here, in registration order -->
+  <div class="scene"></div>
+
+  <div class="vignette"></div>
+  <div class="grain"></div>
+
+  <div class="title">
+    <h1>Gingerbread Village</h1>
+    <p>six agents &middot; one night</p>
+    <div class="rule"></div>
+  </div>
+
+  <div class="hud">
+    <span class="dot"></span>
+    <span>click the village</span>
+    <span class="counter"><span class="egg-count">0</span><span>/5 found</span></span>
+  </div>
+</div>
+
+<!-- supervisor core: registry, clock, audio bus -->
+<script src="core.js"></script>
+
+<!-- plots, each authored by one agent against the same contract -->
+<script src="modules/props.js"></script>
+<script src="modules/house-b.js"></script>
+<script src="modules/tree.js"></script>
+<script src="modules/house-a.js"></script>
+<script src="modules/snowman.js"></script>
+<script src="modules/snow.js"></script>
+
+</body>
+</html>
